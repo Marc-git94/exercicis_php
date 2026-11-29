@@ -1,0 +1,4 @@
+nom,cognoms,naixement,telefon,correu,usuari,carrer,poblacio,cp,tipus,origen,butlleti,condicions
+Aina,"Puig Serra",1998-03-12,612345678,aina@example.com,ainapuig,"Carrer Major, 12",Girona,17001,particular,xarxes,Si,Si
+Marc,"Soler Vidal",1995-07-22,698765432,marc@example.com,marcsoler,"Av. República, 5",Barcelona,08001,estudiant,amics,No,Si
+Laia,"Ferrer Costa",2001-11-05,634112233,laia@example.com,laiaf,"Carrer de l'Església, 3",Tarragona,43001,empresa,cercador,Si,Si

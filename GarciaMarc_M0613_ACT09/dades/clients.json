@@ -1,0 +1,47 @@
+[
+    {
+        "nom": "Aina",
+        "cognoms": "Puig Serra",
+        "naixement": "1998-03-12",
+        "telefon": "612345678",
+        "correu": "aina@example.com",
+        "usuari": "ainapuig",
+        "carrer": "Carrer Major, 12",
+        "poblacio": "Girona",
+        "cp": "17001",
+        "tipus": "particular",
+        "origen": "xarxes",
+        "butlleti": "Si",
+        "condicions": "Si"
+    },
+    {
+        "nom": "Marc",
+        "cognoms": "Soler Vidal",
+        "naixement": "1995-07-22",
+        "telefon": "698765432",
+        "correu": "marc@example.com",
+        "usuari": "marcsoler",
+        "carrer": "Av. República, 5",
+        "poblacio": "Barcelona",
+        "cp": "08001",
+        "tipus": "estudiant",
+        "origen": "amics",
+        "butlleti": "No",
+        "condicions": "Si"
+    },
+    {
+        "nom": "Laia",
+        "cognoms": "Ferrer Costa",
+        "naixement": "2001-11-05",
+        "telefon": "634112233",
+        "correu": "laia@example.com",
+        "usuari": "laiaf",
+        "carrer": "Carrer de l'Església, 3",
+        "poblacio": "Tarragona",
+        "cp": "43001",
+        "tipus": "empresa",
+        "origen": "cercador",
+        "butlleti": "Si",
+        "condicions": "Si"
+    }
+]
